@@ -2,4 +2,6 @@ geo-platform is built using the `Apache Maven <http://maven.apache.org/>`_ envir
 
 Various options (aka lifecycle phases) are available, for example, to avoid testing and just use the compile, use phase: ``mvn compile`` or to install: ``mvn install``, etc.  
 
+To pass tests you may need to first create a postgresql db called ``gp``.
+
 Available lifecycle phases are: validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy, pre-site, site, post-site, site-deploy, pre-clean, clean, post-clean.
