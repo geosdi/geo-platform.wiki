@@ -4,7 +4,7 @@ To add a new base layer you need to configure it into the GPBaseLayerRepository 
 
 I.E.: This is the code that create the customized geoSDI base layer
 
-```xml
+```java
     private Layer createGeoSdiBaseLayer() {
         WMSParams wmsParams = new WMSParams();
         wmsParams.setFormat("image/png");
@@ -26,7 +26,7 @@ At the end you need to create a new value into the BaseLayerValue enum class loc
 
 The geo-platform base layer creation has a lazy initialization then you need to add the created base map into the baseLayerMap repository object adding your implementation into the lookupBaseLayers() method
 i.e.
-```xml
+```java
 baseLayerMap.put(BaseLayerValue.GEOSDI_BASE, new GPBaseLayerCreator() {
 
             @Override
