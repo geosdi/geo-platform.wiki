@@ -1,7 +1,6 @@
 ##  **Add custom base layer to the application**
 ***
-To add a new base layer you need to configure it into the GPBaseLayerRepository class that is located into the `$geo-platform/geoplatform-gui/core/geoplatform-configuration` module.
-You can look at private methods in this class that already create different baselayer to fit the implementation that best addresses to your requirement.
+To add a new base layer you need to configure it into the GPBaseLayerRepository class that is located into the `$geo-platform/geoplatform-gui/core/geoplatform-configuration` module. You can look at the private methods in this class that already create different baselayer to fit the implementation that best adheres to your requirement.
 
 I.E.: This is the code that create the customized geoSDI base layer
 
@@ -25,7 +24,7 @@ I.E.: This is the code that create the customized geoSDI base layer
 you can add another method that realize something like this. 
 At the end you need to create a new value into the BaseLayerValue enum class located into `$geo-platform/geoplatform-gui/core/geoplatform-api` specifying an alias for the new basemap.
 
-The geo-platform base layer creation has a lazy creation then you need to add the created base map into the baseLayerMap repository object adding your implementation into the lookupBaseLayers() method
+The geo-platform base layer creation has a lazy initialization then you need to add the created base map into the baseLayerMap repository object adding your implementation into the lookupBaseLayers() method
 i.e.
 ```xml
 baseLayerMap.put(BaseLayerValue.GEOSDI_BASE, new GPBaseLayerCreator() {
